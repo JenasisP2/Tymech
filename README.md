@@ -4,7 +4,7 @@ Plain HTML, CSS, and JavaScript. No build step and no framework. Converted on 20
 
 ## Files
 
-- `index.html`: every page of the site. Home, What We Do, Gallery, "Not sure what's wrong?", and Request Service.
+- `index.html`: every page of the site. Home, What We Do, Gallery, Blog, "Not sure what's wrong?", and Request Service.
 - `styles.css`: all styles. Brand colors sit as tokens at the top of the file.
 - `app.js`: page switching and the request form. The settings block sits at the top.
 - `assets/`: logo and 12 job photos.
